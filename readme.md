@@ -105,4 +105,4 @@ GitHub: @gabri-silva
 
 Este projeto foi desenvolvido para fins acadêmicos e educacionais.
 
-⭐ Se este projeto foi útil, considere deixar uma estrela no repositório!
+⭐ Se este projeto foi útil, considere deixar uma estrela no repositório! 
